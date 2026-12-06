@@ -160,7 +160,7 @@ class FilesVM(app: Application) : AndroidViewModel(app) {
     fun toggle(p: String) { selected = if (p in selected) selected - p else selected + p }
     fun copyOrCut(cut: Boolean) { clip = selected.toList(); clipCut = cut; selected = emptySet() }
 
-    fun setSort(i: Int) { sort = i; Prefs.setSort(getApplication<Application>(), i) }
+    fun changeSort(i: Int) { sort = i; Prefs.setSort(getApplication<Application>(), i) }
     fun toggleHidden() { showHidden = !showHidden; Prefs.setHidden(getApplication<Application>(), showHidden) }
 
     // ------------------------------------------------------------------ search

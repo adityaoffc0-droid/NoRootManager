@@ -632,7 +632,7 @@ fun FilesScreen(vm: FilesVM, toEditor: () -> Unit, toTerminal: () -> Unit) {
                             DropdownMenu(sortMenu, { sortMenu = false }) {
                                 listOf("Name", "Size", "Date").forEachIndexed { i, n ->
                                     DropdownMenuItem(
-                                        { Text(n) }, { vm.setSort(i); sortMenu = false },
+                                        { Text(n) }, { vm.changeSort(i); sortMenu = false },
                                         leadingIcon = { if (vm.sort == i) Icon(Icons.Default.Check, null) }
                                     )
                                 }
