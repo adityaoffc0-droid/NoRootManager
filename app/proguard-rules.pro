@@ -1,0 +1,2 @@
+-keep class io.github.muntashirakon.** { *; }
+-keep class org.conscrypt.** { *; }
