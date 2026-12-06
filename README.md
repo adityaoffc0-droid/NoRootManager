@@ -1,38 +1,106 @@
-# No Root Manager
 
-Root-free file manager (MT Manager style). Uses **All files access** for fast work on shared storage and
-**Wireless debugging (ADB over Wi-Fi)** for protected folders (`Android/data`, `Android/obb`, `/data/local/tmp`, ...).
+<div align="center">
 
-## What's new in V5
-- **All files access** is requested on first launch (and from the menu / connect screen).
-- **Light, Dark and System theme** (top-right icon on the connect screen, or menu -> Theme). Choice is remembered.
-- Redesigned, more comfortable UI: breadcrumb path bar, coloured file icons, rounded cards, quick-access chips.
-- **Open archives like folders**: `.zip .mcpack .mcaddon .mcworld .mctemplate .apk .xapk .apks .jar .epub .docx .xlsx ...`
-  - Browse folders inside, view text/images, extract selected items or everything to any folder.
-  - Any file -> menu -> *Open as archive*.
-  - **Compress to ZIP** (name it `.mcpack` / `.mcaddon` if you want that extension).
-- **Much faster**: direct file access on shared storage (instant move/rename, buffered copy), folder cache
-  (instant back/forward), instant filter-as-you-type, multi-threaded subfolder search.
-- **Browse without ADB** for normal storage when All files access is granted.
+# No Root Manager V5
+
+### Android Folder Management Utility
+
+<p>
+  <img src="https://img.shields.io/badge/VERSION-V5-blue?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/PLATFORM-ANDROID-3DDC84?style=for-the-badge&logo=android&logoColor=white" />
+  <img src="https://img.shields.io/badge/ROOT-NOT%20REQUIRED-success?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/LICENSE-GPL--3.0-orange?style=for-the-badge" />
+</p>
+
+**No Root. No Shizuku. Full Android Folder Support.**
+
+</div>
+
+---
+
+## About
+
+No Root Manager V5 is an Android utility designed to provide Android folder management without requiring root access or Shizuku.
+
+The application aims to make file and folder management easier for Android users, especially when working with supported scripts, holograms, and other tools.
 
 ## Features
-- Pairing via notification (6-digit code input), auto-connect via mDNS, key is stored (pair once)
-- Multi-select, copy, move, paste, delete, rename, new folder/file, chmod, properties
-- Text editor, image viewer, install APK, search, sort, show hidden files
-- Import files from local storage / export files to local storage
-- Shell terminal (needs ADB), storage info
-- "Update Official" popup (Channel button opens WhatsApp)
 
-## Build with GitHub Actions
-1. Upload this folder's contents to a GitHub repo (`main` branch).
-2. Actions -> Build APK -> Run workflow (or it runs on push).
-3. Download `NoRootManagerV5.apk` from Artifacts -> NoRootManagerV5.
+| Feature | Description |
+|---|---|
+| Android Folder Support | Supports Android folder management |
+| No Shizuku | No Shizuku service required |
+| No Root | No root access required |
+| Safety Focused | Designed to work without root access |
+| Script Support | Supports compatible scripts |
+| Hologram Support | Supports compatible hologram tools |
+| Other Tools | Designed for additional utilities |
 
-Local build: `gradle assembleDebug` (Gradle 8.7, JDK 17).
+## Main Advantages
 
-## Notes
-- Requires Android 11+. ADB features need Wi-Fi; the connection drops if Wireless debugging is turned off or Wi-Fi changes.
-- Android limitation: even with All files access, `Android/data` and `Android/obb` stay blocked for normal apps
-  — they are reached through ADB (shell user). The shell user still **cannot** read other apps' `/data/data/<app>`.
-- Archives located in ADB-only folders are first copied to the app cache, then opened.
-- Supported archive format: ZIP family only (7z/rar/tar are not supported).
+- Simple and user-friendly interface
+- No root access required
+- No Shizuku installation required
+- Android folder management support
+- Designed for compatible scripts and tools
+- Lightweight utility concept
+
+## Compatibility
+
+- Android devices
+- Android storage permissions may be required
+- Compatibility depends on Android version and device restrictions
+
+## Screenshots
+
+Add your application screenshots below.
+
+```text
+screenshots/
+├── home.png
+├── android-folder.png
+└── file-manager.png
+```
+
+## Disclaimer
+
+No Root Manager V5 is provided as an Android utility.
+
+- Compatibility may vary depending on Android versions.
+- Some Android folder operations may be restricted by the operating system.
+- Users should only grant necessary permissions.
+- Third-party scripts and tools are not guaranteed to be safe.
+
+## License
+
+No Root Manager V5 is licensed under the GNU General Public License v3.0.
+
+You are free to:
+
+- Use the software.
+- Study the source code.
+- Modify the source code.
+- Distribute original copies.
+- Distribute modified versions under GPL-3.0 terms.
+
+See the [LICENSE](LICENSE) file for the complete license.
+
+<p align="center">
+  <a href="https://www.gnu.org/licenses/gpl-3.0.html">
+    <img src="https://www.gnu.org/graphics/gplv3-or-later.png" width="120" alt="GPL v3 License">
+  </a>
+</p>
+
+---
+
+<div align="center">
+
+## No Root Manager V5
+
+**ANDROID FOLDER SUPPORT**
+
+No Root Access Required
+
+Licensed under GNU GPL v3.0
+
+</div>
